@@ -34,6 +34,7 @@ from typing import Any
 
 CPU_MODEL_BASE = "qemu64,+smep,+smap,+umip,+rdrand,+rdtscp"
 CPU_MODEL_HW = CPU_MODEL_BASE + ",+pcid,+invpcid,+ssse3,+sse4.1,+sha-ni,+erms,+fsrm"
+CPU_MODEL_HOST = "host"
 
 METRIC_RE = re.compile(
     r"^BENCH-METRIC\s+suite=([a-z0-9_]+)\s+name=([a-z0-9_]+)\s+value=([0-9]+)\s+"
@@ -264,7 +265,11 @@ def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     ap = argparse.ArgumentParser()
     ap.add_argument("--target", choices=["host", "nilix"], required=True)
-    ap.add_argument("--profile", choices=["linux_host", "kvm_4vcpu", "kvm_4vcpu_hw"], default=None)
+    ap.add_argument(
+        "--profile",
+        choices=["linux_host", "kvm_4vcpu", "kvm_4vcpu_hw", "kvm_4vcpu_host"],
+        default=None,
+    )
     ap.add_argument("--src", type=Path, default=repo_root / "bench/nilix_syscall_bench.c")
     ap.add_argument("--bin", type=Path, default=repo_root / "bench/build/nilix_syscall_bench")
     ap.add_argument("--nilix-repo", type=Path, default=None)
@@ -298,7 +303,12 @@ def main() -> int:
         if not args.esp or not args.busybox:
             ap.error("--esp and --busybox are required for --target nilix")
         profile = args.profile or "kvm_4vcpu_hw"
-        cpu_model = CPU_MODEL_HW if profile == "kvm_4vcpu_hw" else CPU_MODEL_BASE
+        if profile == "kvm_4vcpu_host":
+            cpu_model = CPU_MODEL_HOST
+        elif profile == "kvm_4vcpu_hw":
+            cpu_model = CPU_MODEL_HW
+        else:
+            cpu_model = CPU_MODEL_BASE
         ovmf = find_ovmf()
         with tempfile.TemporaryDirectory(prefix="nilix-bench-run-") as td:
             disk = Path(td) / "bench.img"

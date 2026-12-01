@@ -1,21 +1,21 @@
 # Nilix vs Linux x86-64 Syscall Coverage & Gap Report
 
-- **Generated at**: `2026-12-01T14:44:08Z`
-- **Nilix commit**: `8532e46` (`kernel/seccomp/syscall_table.rs`)
+- **Generated at**: `2026-12-01T16:25:34Z`
+- **Nilix commit**: `cc12437` (`kernel/seccomp/syscall_table.rs`)
 - **Linux x86-64 reference**: `/usr/include/asm/unistd_64.h` (386 syscalls)
 
 ## Coverage Summary
 
 | Category | Count | Share |
 |---|---:|---:|
-| **Implemented Linux ABI syscalls** | **194** | **50.26%** |
-| Missing — **P0** (High-impact app/runtime/container) | 31 | 8.0% |
+| **Implemented Linux ABI syscalls** | **198** | **51.3%** |
+| Missing — **P0** (High-impact app/runtime/container) | 27 | 7.0% |
 | Missing — **P1** (Common POSIX/middleware/SysV/inotify/xattr) | 56 | 14.5% |
 | Missing — **P2** (Modern Linux 5.x/6.x: io_uring/bpf/landlock/new mount API) | 41 | 10.6% |
 | Missing — **P3** (Legacy/NUMA/modules/deprecated ABI) | 64 | 16.6% |
 | **Nilix native extension syscalls (500–524)** | **24** | — |
 
-## P0 Missing Syscalls (Highest Practical Impact) (31)
+## P0 Missing Syscalls (Highest Practical Impact) (27)
 
 | NR | Syscall | Subsystem | Notes |
 |---:|---|---|---|
@@ -35,16 +35,12 @@
 | `276` | `tee` | VFS Locking & Zero-Copy I/O | Zero-copy pipe-to-pipe duplication |
 | `278` | `vmsplice` | VFS Locking & Zero-Copy I/O | Splice user pages into pipe |
 | `285` | `fallocate` | VFS Locking & Zero-Copy I/O | Preallocate / punch holes in files (DBs/archives) |
-| `295` | `preadv` | Vectored & Batch I/O | Positioned scatter-gather read |
-| `296` | `pwritev` | Vectored & Batch I/O | Positioned scatter-gather write |
 | `299` | `recvmmsg` | Vectored & Batch I/O | Batched UDP/socket receives |
 | `307` | `sendmmsg` | Vectored & Batch I/O | Batched UDP/socket sends (DNS/QUIC/high-PPS) |
 | `314` | `sched_setattr` | Process, Debug & Scheduling | Extended scheduler attributes (SCHED_DEADLINE/util clamp) |
 | `315` | `sched_getattr` | Process, Debug & Scheduling | Query extended scheduler attributes |
 | `322` | `execveat` | Process, Debug & Scheduling | Execute relative to dirfd / AT_EMPTY_PATH (fexecve) |
 | `326` | `copy_file_range` | VFS Locking & Zero-Copy I/O | In-kernel file-to-file copy (coreutils/Rust std::fs::copy) |
-| `327` | `preadv2` | Vectored & Batch I/O | Positioned scatter-gather read with RWF_* flags |
-| `328` | `pwritev2` | Vectored & Batch I/O | Positioned scatter-gather write with RWF_* flags |
 | `424` | `pidfd_send_signal` | Process, Debug & Scheduling | Race-free signal delivery via pidfd |
 | `434` | `pidfd_open` | Process, Debug & Scheduling | Race-free PID file descriptor (runc/systemd/Rust) |
 | `436` | `close_range` | Modern FD & Event | Bulk close / CLOEXEC FD range (musl/glibc/Rust/Python spawn) |
@@ -162,9 +158,9 @@
 
 `getdents(78)`, `uselib(134)`, `personality(135)`, `ustat(136)`, `sysfs(139)`, `vhangup(153)`, `modify_ldt(154)`, `_sysctl(156)`, `adjtimex(159)`, `acct(163)`, `swapon(167)`, `swapoff(168)`, `iopl(172)`, `ioperm(173)`, `create_module(174)`, `init_module(175)`, `delete_module(176)`, `get_kernel_syms(177)`, `query_module(178)`, `quotactl(179)`, `nfsservctl(180)`, `getpmsg(181)`, `putpmsg(182)`, `afs_syscall(183)`, `tuxcall(184)`, `security(185)`, `set_thread_area(205)`, `io_setup(206)`, `io_destroy(207)`, `io_getevents(208)`, `io_submit(209)`, `io_cancel(210)`, `get_thread_area(211)`, `lookup_dcookie(212)`, `epoll_ctl_old(214)`, `epoll_wait_old(215)`, `remap_file_pages(216)`, `restart_syscall(219)`, `vserver(236)`, `mbind(237)`, `set_mempolicy(238)`, `get_mempolicy(239)`, `kexec_load(246)`, `add_key(248)`, `request_key(249)`, `keyctl(250)`, `ioprio_set(251)`, `ioprio_get(252)`, `migrate_pages(256)`, `move_pages(279)`, `name_to_handle_at(303)`, `open_by_handle_at(304)`, `clock_adjtime(305)`, `kcmp(312)`, `finit_module(313)`, `kexec_file_load(320)`, `pkey_mprotect(329)`, `pkey_alloc(330)`, `pkey_free(331)`, `io_pgetevents(333)`, `uretprobe(335)`, `uprobe(336)`, `quotactl_fd(443)`, `set_mempolicy_home_node(450)`
 
-## Implemented Linux ABI Syscalls (194)
+## Implemented Linux ABI Syscalls (198)
 
-`read(0)`, `write(1)`, `open(2)`, `close(3)`, `stat(4)`, `fstat(5)`, `lstat(6)`, `poll(7)`, `lseek(8)`, `mmap(9)`, `mprotect(10)`, `munmap(11)`, `brk(12)`, `rt_sigaction(13)`, `rt_sigprocmask(14)`, `rt_sigreturn(15)`, `ioctl(16)`, `pread64(17)`, `pwrite64(18)`, `readv(19)`, `writev(20)`, `access(21)`, `pipe(22)`, `select(23)`, `sched_yield(24)`, `mremap(25)`, `msync(26)`, `madvise(28)`, `dup(32)`, `dup2(33)`, `nanosleep(35)`, `getitimer(36)`, `alarm(37)`, `setitimer(38)`, `getpid(39)`, `socket(41)`, `connect(42)`, `accept(43)`, `sendto(44)`, `recvfrom(45)`, `sendmsg(46)`, `recvmsg(47)`, `shutdown(48)`, `bind(49)`, `listen(50)`, `getsockname(51)`, `getpeername(52)`, `socketpair(53)`, `setsockopt(54)`, `getsockopt(55)`, `clone(56)`, `fork(57)`, `execve(59)`, `exit(60)`, `wait4(61)`, `kill(62)`, `uname(63)`, `fcntl(72)`, `fsync(74)`, `fdatasync(75)`, `truncate(76)`, `ftruncate(77)`, `getcwd(79)`, `chdir(80)`, `fchdir(81)`, `rename(82)`, `mkdir(83)`, `rmdir(84)`, `link(86)`, `unlink(87)`, `symlink(88)`, `readlink(89)`, `chmod(90)`, `fchmod(91)`, `chown(92)`, `fchown(93)`, `lchown(94)`, `umask(95)`, `gettimeofday(96)`, `getrlimit(97)`, `getrusage(98)`, `sysinfo(99)`, `times(100)`, `getuid(102)`, `getgid(104)`, `setuid(105)`, `setgid(106)`, `geteuid(107)`, `getegid(108)`, `setpgid(109)`, `getppid(110)`, `getpgrp(111)`, `setsid(112)`, `setreuid(113)`, `setregid(114)`, `getgroups(115)`, `setgroups(116)`, `setresuid(117)`, `getresuid(118)`, `setresgid(119)`, `getresgid(120)`, `getpgid(121)`, `setfsuid(122)`, `setfsgid(123)`, `getsid(124)`, `capget(125)`, `capset(126)`, `rt_sigpending(127)`, `rt_sigtimedwait(128)`, `rt_sigqueueinfo(129)`, `rt_sigsuspend(130)`, `sigaltstack(131)`, `mknod(133)`, `statfs(137)`, `fstatfs(138)`, `getpriority(140)`, `setpriority(141)`, `mlock(149)`, `munlock(150)`, `mlockall(151)`, `munlockall(152)`, `pivot_root(155)`, `prctl(157)`, `arch_prctl(158)`, `setrlimit(160)`, `chroot(161)`, `sync(162)`, `gettid(186)`, `tkill(200)`, `futex(202)`, `sched_setaffinity(203)`, `sched_getaffinity(204)`, `epoll_create(213)`, `getdents64(217)`, `set_tid_address(218)`, `timer_create(222)`, `timer_settime(223)`, `timer_gettime(224)`, `timer_getoverrun(225)`, `timer_delete(226)`, `clock_gettime(228)`, `clock_getres(229)`, `clock_nanosleep(230)`, `exit_group(231)`, `epoll_wait(232)`, `epoll_ctl(233)`, `tgkill(234)`, `waitid(247)`, `openat(257)`, `mkdirat(258)`, `mknodat(259)`, `fchownat(260)`, `newfstatat(262)`, `unlinkat(263)`, `renameat(264)`, `linkat(265)`, `symlinkat(266)`, `readlinkat(267)`, `fchmodat(268)`, `faccessat(269)`, `pselect6(270)`, `ppoll(271)`, `unshare(272)`, `set_robust_list(273)`, `get_robust_list(274)`, `sync_file_range(277)`, `utimensat(280)`, `epoll_pwait(281)`, `signalfd(282)`, `timerfd_create(283)`, `eventfd(284)`, `timerfd_settime(286)`, `timerfd_gettime(287)`, `accept4(288)`, `signalfd4(289)`, `eventfd2(290)`, `epoll_create1(291)`, `dup3(292)`, `pipe2(293)`, `rt_tgsigqueueinfo(297)`, `prlimit64(302)`, `setns(308)`, `getcpu(309)`, `renameat2(316)`, `seccomp(317)`, `getrandom(318)`, `memfd_create(319)`, `membarrier(324)`, `statx(332)`, `rseq(334)`, `clone3(435)`, `openat2(437)`, `faccessat2(439)`, `fchmodat2(452)`
+`read(0)`, `write(1)`, `open(2)`, `close(3)`, `stat(4)`, `fstat(5)`, `lstat(6)`, `poll(7)`, `lseek(8)`, `mmap(9)`, `mprotect(10)`, `munmap(11)`, `brk(12)`, `rt_sigaction(13)`, `rt_sigprocmask(14)`, `rt_sigreturn(15)`, `ioctl(16)`, `pread64(17)`, `pwrite64(18)`, `readv(19)`, `writev(20)`, `access(21)`, `pipe(22)`, `select(23)`, `sched_yield(24)`, `mremap(25)`, `msync(26)`, `madvise(28)`, `dup(32)`, `dup2(33)`, `nanosleep(35)`, `getitimer(36)`, `alarm(37)`, `setitimer(38)`, `getpid(39)`, `socket(41)`, `connect(42)`, `accept(43)`, `sendto(44)`, `recvfrom(45)`, `sendmsg(46)`, `recvmsg(47)`, `shutdown(48)`, `bind(49)`, `listen(50)`, `getsockname(51)`, `getpeername(52)`, `socketpair(53)`, `setsockopt(54)`, `getsockopt(55)`, `clone(56)`, `fork(57)`, `execve(59)`, `exit(60)`, `wait4(61)`, `kill(62)`, `uname(63)`, `fcntl(72)`, `fsync(74)`, `fdatasync(75)`, `truncate(76)`, `ftruncate(77)`, `getcwd(79)`, `chdir(80)`, `fchdir(81)`, `rename(82)`, `mkdir(83)`, `rmdir(84)`, `link(86)`, `unlink(87)`, `symlink(88)`, `readlink(89)`, `chmod(90)`, `fchmod(91)`, `chown(92)`, `fchown(93)`, `lchown(94)`, `umask(95)`, `gettimeofday(96)`, `getrlimit(97)`, `getrusage(98)`, `sysinfo(99)`, `times(100)`, `getuid(102)`, `getgid(104)`, `setuid(105)`, `setgid(106)`, `geteuid(107)`, `getegid(108)`, `setpgid(109)`, `getppid(110)`, `getpgrp(111)`, `setsid(112)`, `setreuid(113)`, `setregid(114)`, `getgroups(115)`, `setgroups(116)`, `setresuid(117)`, `getresuid(118)`, `setresgid(119)`, `getresgid(120)`, `getpgid(121)`, `setfsuid(122)`, `setfsgid(123)`, `getsid(124)`, `capget(125)`, `capset(126)`, `rt_sigpending(127)`, `rt_sigtimedwait(128)`, `rt_sigqueueinfo(129)`, `rt_sigsuspend(130)`, `sigaltstack(131)`, `mknod(133)`, `statfs(137)`, `fstatfs(138)`, `getpriority(140)`, `setpriority(141)`, `mlock(149)`, `munlock(150)`, `mlockall(151)`, `munlockall(152)`, `pivot_root(155)`, `prctl(157)`, `arch_prctl(158)`, `setrlimit(160)`, `chroot(161)`, `sync(162)`, `gettid(186)`, `tkill(200)`, `futex(202)`, `sched_setaffinity(203)`, `sched_getaffinity(204)`, `epoll_create(213)`, `getdents64(217)`, `set_tid_address(218)`, `timer_create(222)`, `timer_settime(223)`, `timer_gettime(224)`, `timer_getoverrun(225)`, `timer_delete(226)`, `clock_gettime(228)`, `clock_getres(229)`, `clock_nanosleep(230)`, `exit_group(231)`, `epoll_wait(232)`, `epoll_ctl(233)`, `tgkill(234)`, `waitid(247)`, `openat(257)`, `mkdirat(258)`, `mknodat(259)`, `fchownat(260)`, `newfstatat(262)`, `unlinkat(263)`, `renameat(264)`, `linkat(265)`, `symlinkat(266)`, `readlinkat(267)`, `fchmodat(268)`, `faccessat(269)`, `pselect6(270)`, `ppoll(271)`, `unshare(272)`, `set_robust_list(273)`, `get_robust_list(274)`, `sync_file_range(277)`, `utimensat(280)`, `epoll_pwait(281)`, `signalfd(282)`, `timerfd_create(283)`, `eventfd(284)`, `timerfd_settime(286)`, `timerfd_gettime(287)`, `accept4(288)`, `signalfd4(289)`, `eventfd2(290)`, `epoll_create1(291)`, `dup3(292)`, `pipe2(293)`, `preadv(295)`, `pwritev(296)`, `rt_tgsigqueueinfo(297)`, `prlimit64(302)`, `setns(308)`, `getcpu(309)`, `renameat2(316)`, `seccomp(317)`, `getrandom(318)`, `memfd_create(319)`, `membarrier(324)`, `preadv2(327)`, `pwritev2(328)`, `statx(332)`, `rseq(334)`, `clone3(435)`, `openat2(437)`, `faccessat2(439)`, `fchmodat2(452)`
 
 ## Nilix Native Extension Syscalls (24)
 

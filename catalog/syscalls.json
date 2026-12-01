@@ -1,16 +1,16 @@
 {
   "schema": "nilix-bench.syscalls.v1",
-  "generated_at": "2026-12-01T14:44:08Z",
-  "nilix_commit": "8532e46",
+  "generated_at": "2026-12-01T16:25:34Z",
+  "nilix_commit": "cc12437",
   "linux_unistd_source": "/usr/include/asm/unistd_64.h",
   "summary": {
     "linux_x86_64_total": 386,
-    "nilix_linux_implemented": 194,
-    "nilix_linux_coverage_pct": 50.26,
+    "nilix_linux_implemented": 198,
+    "nilix_linux_coverage_pct": 51.3,
     "nilix_native_extensions": 24,
-    "missing_total": 192,
+    "missing_total": 188,
     "missing_by_priority": {
-      "P0": 31,
+      "P0": 27,
       "P1": 56,
       "P2": 41,
       "P3": 64
@@ -2380,18 +2380,18 @@
     {
       "nr": 295,
       "name": "preadv",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Positioned scatter-gather read"
+      "nilix_status": "implemented",
+      "nilix_variant": "Preadv",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 296,
       "name": "pwritev",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Positioned scatter-gather write"
+      "nilix_status": "implemented",
+      "nilix_variant": "Pwritev",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 297,
@@ -2636,18 +2636,18 @@
     {
       "nr": 327,
       "name": "preadv2",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Positioned scatter-gather read with RWF_* flags"
+      "nilix_status": "implemented",
+      "nilix_variant": "Preadv2",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 328,
       "name": "pwritev2",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Positioned scatter-gather write with RWF_* flags"
+      "nilix_status": "implemented",
+      "nilix_variant": "Pwritev2",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 329,
