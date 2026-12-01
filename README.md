@@ -14,7 +14,7 @@ Comprehensive syscall & subsystem microbenchmark suite, Linux x86-64 comparison 
 
 ## Headline Snapshot (Nilix `6ceed62` vs Host Linux `Linux 7.3.6-300.fc45.x86_64`)
 
-- **Syscall coverage**: **207 / 386 (53.63%)** Linux x86-64 ABI + **24** Nilix native extensions
+- **Syscall coverage**: **222 / 386 (57.51%)** Linux x86-64 ABI + **24** Nilix native extensions
 - **Benchmarks measured**: **110** on Nilix HW (`4` beat Host Linux, `12` at `>= 0.80x` parity)
 
 | Canonical Benchmark | Host Linux | Nilix `kvm_4vcpu` | Nilix `kvm_4vcpu_hw` | HW vs Host |

@@ -1,6 +1,6 @@
 # Nilix vs Host Linux — Comprehensive Syscall Benchmark Report
 
-- **Generated at**: `2026-12-01T21:28:18Z`
+- **Generated at**: `2026-12-01T22:48:40Z`
 - **Nilix commit**: `6ceed62`
 - **Host Linux**: `Linux 7.3.6-300.fc45.x86_64` on `11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz`
 - **Nilix `kvm_4vcpu`**: `4 vCPU, 512M, qemu64,+smep,+smap,+umip,+rdrand,+rdtscp`
@@ -13,7 +13,7 @@
 
 - **Beating Host Linux (`>= 1.00x`)**: **4 / 110** benchmarks
 - **Near Parity or Faster (`>= 0.80x`)**: **12 / 110** benchmarks
-- **Linux x86-64 Syscall Coverage**: **207 / 386 (53.63%)** + **24** Nilix native syscalls
+- **Linux x86-64 Syscall Coverage**: **222 / 386 (57.51%)** + **24** Nilix native syscalls
 
 ### Top 10 Nilix Wins vs Host Linux (`kvm_4vcpu_hw`)
 

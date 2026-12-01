@@ -1,16 +1,16 @@
 {
   "schema": "nilix-bench.syscalls.v1",
-  "generated_at": "2026-12-01T19:41:40Z",
-  "nilix_commit": "a27729f",
+  "generated_at": "2026-12-01T22:48:40Z",
+  "nilix_commit": "4874b8b",
   "linux_unistd_source": "/usr/include/asm/unistd_64.h",
   "summary": {
     "linux_x86_64_total": 386,
-    "nilix_linux_implemented": 207,
-    "nilix_linux_coverage_pct": 53.63,
+    "nilix_linux_implemented": 222,
+    "nilix_linux_coverage_pct": 57.51,
     "nilix_native_extensions": 24,
-    "missing_total": 179,
+    "missing_total": 164,
     "missing_by_priority": {
-      "P0": 18,
+      "P0": 3,
       "P1": 56,
       "P2": 41,
       "P3": 64
@@ -1156,58 +1156,58 @@
     {
       "nr": 142,
       "name": "sched_setparam",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "POSIX scheduling priority parameter"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedSetparam",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 143,
       "name": "sched_getparam",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Query POSIX scheduling parameter"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedGetparam",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 144,
       "name": "sched_setscheduler",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "POSIX scheduling policy control"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedSetscheduler",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 145,
       "name": "sched_getscheduler",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Query POSIX scheduling policy"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedGetscheduler",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 146,
       "name": "sched_get_priority_max",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "POSIX policy max priority"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedGetPriorityMax",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 147,
       "name": "sched_get_priority_min",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "POSIX policy min priority"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedGetPriorityMin",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 148,
       "name": "sched_rr_get_interval",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Query SCHED_RR quantum"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedRrGetInterval",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 149,
@@ -2412,10 +2412,10 @@
     {
       "nr": 299,
       "name": "recvmmsg",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Batched UDP/socket receives"
+      "nilix_status": "implemented",
+      "nilix_variant": "Recvmmsg",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 300,
@@ -2476,10 +2476,10 @@
     {
       "nr": 307,
       "name": "sendmmsg",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Vectored & Batch I/O",
-      "note": "Batched UDP/socket sends (DNS/QUIC/high-PPS)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Sendmmsg",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 308,
@@ -2532,18 +2532,18 @@
     {
       "nr": 314,
       "name": "sched_setattr",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Extended scheduler attributes (SCHED_DEADLINE/util clamp)"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedSetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 315,
       "name": "sched_getattr",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Query extended scheduler attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "SchedGetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 316,
@@ -2596,10 +2596,10 @@
     {
       "nr": 322,
       "name": "execveat",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Execute relative to dirfd / AT_EMPTY_PATH (fexecve)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Execveat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::PrivateNeverPledged"
     },
     {
       "nr": 323,
@@ -2716,10 +2716,10 @@
     {
       "nr": 424,
       "name": "pidfd_send_signal",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Race-free signal delivery via pidfd"
+      "nilix_status": "implemented",
+      "nilix_variant": "PidfdSendSignal",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 425,
@@ -2796,10 +2796,10 @@
     {
       "nr": 434,
       "name": "pidfd_open",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Race-free PID file descriptor (runc/systemd/Rust)"
+      "nilix_status": "implemented",
+      "nilix_variant": "PidfdOpen",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 435,
@@ -2828,10 +2828,10 @@
     {
       "nr": 438,
       "name": "pidfd_getfd",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Duplicate FD from target process via pidfd"
+      "nilix_status": "implemented",
+      "nilix_variant": "PidfdGetfd",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 439,
