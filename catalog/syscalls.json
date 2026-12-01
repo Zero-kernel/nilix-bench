@@ -1,16 +1,16 @@
 {
   "schema": "nilix-bench.syscalls.v1",
-  "generated_at": "2026-12-01T17:53:08Z",
-  "nilix_commit": "5c4c025",
+  "generated_at": "2026-12-01T19:41:40Z",
+  "nilix_commit": "a27729f",
   "linux_unistd_source": "/usr/include/asm/unistd_64.h",
   "summary": {
     "linux_x86_64_total": 386,
-    "nilix_linux_implemented": 198,
-    "nilix_linux_coverage_pct": 51.3,
+    "nilix_linux_implemented": 207,
+    "nilix_linux_coverage_pct": 53.63,
     "nilix_native_extensions": 24,
-    "missing_total": 188,
+    "missing_total": 179,
     "missing_by_priority": {
-      "P0": 27,
+      "P0": 18,
       "P1": 56,
       "P2": 41,
       "P3": 64
@@ -340,10 +340,10 @@
     {
       "nr": 40,
       "name": "sendfile",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "Zero-copy file-to-socket transfer (nginx/web servers)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Sendfile",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 41,
@@ -604,10 +604,10 @@
     {
       "nr": 73,
       "name": "flock",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "BSD advisory file locking (SQLite/pkg managers/daemons)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Flock",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 74,
@@ -2220,18 +2220,18 @@
     {
       "nr": 275,
       "name": "splice",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "Zero-copy pipe/socket/file data movement"
+      "nilix_status": "implemented",
+      "nilix_variant": "Splice",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 276,
       "name": "tee",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "Zero-copy pipe-to-pipe duplication"
+      "nilix_status": "implemented",
+      "nilix_variant": "Tee",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 277,
@@ -2244,10 +2244,10 @@
     {
       "nr": 278,
       "name": "vmsplice",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "Splice user pages into pipe"
+      "nilix_status": "implemented",
+      "nilix_variant": "Vmsplice",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 279,
@@ -2300,10 +2300,10 @@
     {
       "nr": 285,
       "name": "fallocate",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "Preallocate / punch holes in files (DBs/archives)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fallocate",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 286,
@@ -2628,10 +2628,10 @@
     {
       "nr": 326,
       "name": "copy_file_range",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "VFS Locking & Zero-Copy I/O",
-      "note": "In-kernel file-to-file copy (coreutils/Rust std::fs::copy)"
+      "nilix_status": "implemented",
+      "nilix_variant": "CopyFileRange",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 327,
@@ -2812,10 +2812,10 @@
     {
       "nr": 436,
       "name": "close_range",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Modern FD & Event",
-      "note": "Bulk close / CLOEXEC FD range (musl/glibc/Rust/Python spawn)"
+      "nilix_status": "implemented",
+      "nilix_variant": "CloseRange",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 437,
@@ -2852,10 +2852,10 @@
     {
       "nr": 441,
       "name": "epoll_pwait2",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Modern FD & Event",
-      "note": "Nanosecond-timeout epoll_pwait"
+      "nilix_status": "implemented",
+      "nilix_variant": "EpollPwait2",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 442,
