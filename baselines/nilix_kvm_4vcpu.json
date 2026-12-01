@@ -1,10 +1,10 @@
 {
   "schema": "nilix-bench.results.v1",
   "profile": "kvm_4vcpu",
-  "measured_at": "2026-12-01T12:25:29Z",
+  "measured_at": "2026-12-01T14:43:58Z",
   "environment": {
     "os": "Nilix",
-    "nilix_commit": "1202fb4",
+    "nilix_commit": "8532e46",
     "accel": "kvm",
     "cpus": 4,
     "mem": "512M",
@@ -20,7 +20,7 @@
     "getpid_ns": {
       "suite": "proc",
       "name": "getpid_ns",
-      "value": 2567,
+      "value": 2685,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -30,7 +30,7 @@
     "gettid_ns": {
       "suite": "proc",
       "name": "gettid_ns",
-      "value": 2378,
+      "value": 2036,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -40,7 +40,7 @@
     "getppid_ns": {
       "suite": "proc",
       "name": "getppid_ns",
-      "value": 2688,
+      "value": 2270,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -50,7 +50,7 @@
     "getuid_ns": {
       "suite": "proc",
       "name": "getuid_ns",
-      "value": 2586,
+      "value": 2383,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -60,7 +60,7 @@
     "geteuid_ns": {
       "suite": "proc",
       "name": "geteuid_ns",
-      "value": 2427,
+      "value": 2255,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -70,7 +70,7 @@
     "getgid_ns": {
       "suite": "proc",
       "name": "getgid_ns",
-      "value": 2480,
+      "value": 2196,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -80,7 +80,7 @@
     "getegid_ns": {
       "suite": "proc",
       "name": "getegid_ns",
-      "value": 2498,
+      "value": 2152,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -90,7 +90,7 @@
     "getpgrp_ns": {
       "suite": "proc",
       "name": "getpgrp_ns",
-      "value": 2462,
+      "value": 2024,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -100,7 +100,7 @@
     "getpgid_ns": {
       "suite": "proc",
       "name": "getpgid_ns",
-      "value": 2760,
+      "value": 2477,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -110,7 +110,7 @@
     "getsid_ns": {
       "suite": "proc",
       "name": "getsid_ns",
-      "value": 2793,
+      "value": 2428,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -120,7 +120,7 @@
     "getresuid_ns": {
       "suite": "proc",
       "name": "getresuid_ns",
-      "value": 3325,
+      "value": 2757,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -130,7 +130,7 @@
     "getresgid_ns": {
       "suite": "proc",
       "name": "getresgid_ns",
-      "value": 3390,
+      "value": 2715,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -140,7 +140,7 @@
     "getgroups_ns": {
       "suite": "proc",
       "name": "getgroups_ns",
-      "value": 4057,
+      "value": 2558,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -150,7 +150,7 @@
     "getcpu_ns": {
       "suite": "proc",
       "name": "getcpu_ns",
-      "value": 4278,
+      "value": 2589,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -160,7 +160,7 @@
     "umask_ns": {
       "suite": "proc",
       "name": "umask_ns",
-      "value": 2735,
+      "value": 2449,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -170,7 +170,7 @@
     "getpriority_ns": {
       "suite": "proc",
       "name": "getpriority_ns",
-      "value": 2733,
+      "value": 2728,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -180,7 +180,7 @@
     "uname_ns": {
       "suite": "proc",
       "name": "uname_ns",
-      "value": 2459,
+      "value": 2448,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -190,7 +190,7 @@
     "sysinfo_ns": {
       "suite": "proc",
       "name": "sysinfo_ns",
-      "value": 3090,
+      "value": 3013,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -200,7 +200,7 @@
     "getrlimit_ns": {
       "suite": "proc",
       "name": "getrlimit_ns",
-      "value": 2611,
+      "value": 2560,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -210,7 +210,7 @@
     "prlimit64_ns": {
       "suite": "proc",
       "name": "prlimit64_ns",
-      "value": 2759,
+      "value": 2869,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -220,7 +220,7 @@
     "getrusage_ns": {
       "suite": "proc",
       "name": "getrusage_ns",
-      "value": 2674,
+      "value": 2766,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -230,7 +230,7 @@
     "times_ns": {
       "suite": "proc",
       "name": "times_ns",
-      "value": 2695,
+      "value": 2680,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -240,7 +240,7 @@
     "sched_yield_ns": {
       "suite": "proc",
       "name": "sched_yield_ns",
-      "value": 2167,
+      "value": 2276,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -250,7 +250,7 @@
     "sched_getaffinity_ns": {
       "suite": "proc",
       "name": "sched_getaffinity_ns",
-      "value": 2748,
+      "value": 2757,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -260,7 +260,7 @@
     "capget_ns": {
       "suite": "proc",
       "name": "capget_ns",
-      "value": 2735,
+      "value": 2768,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -270,7 +270,7 @@
     "fork_exit_wait4_ns": {
       "suite": "proc",
       "name": "fork_exit_wait4_ns",
-      "value": 101797,
+      "value": 114448,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -282,7 +282,7 @@
     "clone_thread_join_ns": {
       "suite": "proc",
       "name": "clone_thread_join_ns",
-      "value": 210555,
+      "value": 219027,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -294,7 +294,7 @@
     "clock_gettime_raw_ns": {
       "suite": "time",
       "name": "clock_gettime_raw_ns",
-      "value": 2193,
+      "value": 2105,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -304,7 +304,7 @@
     "clock_getres_ns": {
       "suite": "time",
       "name": "clock_getres_ns",
-      "value": 2410,
+      "value": 1978,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -314,7 +314,7 @@
     "gettimeofday_raw_ns": {
       "suite": "time",
       "name": "gettimeofday_raw_ns",
-      "value": 2484,
+      "value": 2208,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -324,7 +324,7 @@
     "getrandom_32b_ns": {
       "suite": "time",
       "name": "getrandom_32b_ns",
-      "value": 3216,
+      "value": 4180,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -334,7 +334,7 @@
     "getrandom_4k_ns": {
       "suite": "time",
       "name": "getrandom_4k_ns",
-      "value": 30869,
+      "value": 34852,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -344,7 +344,7 @@
     "nanosleep_0_ns": {
       "suite": "time",
       "name": "nanosleep_0_ns",
-      "value": 2325,
+      "value": 2427,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -354,7 +354,7 @@
     "clock_nanosleep_0_ns": {
       "suite": "time",
       "name": "clock_nanosleep_0_ns",
-      "value": 2234,
+      "value": 2602,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -364,7 +364,7 @@
     "open_read_close_ops_sec": {
       "suite": "vfs_meta",
       "name": "open_read_close_ops_sec",
-      "value": 99431,
+      "value": 84956,
       "unit": "ops/s",
       "direction": "higher",
       "syscalls": [
@@ -376,7 +376,7 @@
     "openat_close_ns": {
       "suite": "vfs_meta",
       "name": "openat_close_ns",
-      "value": 7752,
+      "value": 7980,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -387,7 +387,7 @@
     "openat2_close_ns": {
       "suite": "vfs_meta",
       "name": "openat2_close_ns",
-      "value": 8463,
+      "value": 8611,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -398,7 +398,7 @@
     "stat_ns": {
       "suite": "vfs_meta",
       "name": "stat_ns",
-      "value": 4149,
+      "value": 3975,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -408,7 +408,7 @@
     "fstat_ns": {
       "suite": "vfs_meta",
       "name": "fstat_ns",
-      "value": 3085,
+      "value": 2975,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -418,7 +418,7 @@
     "lstat_ns": {
       "suite": "vfs_meta",
       "name": "lstat_ns",
-      "value": 4125,
+      "value": 4036,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -428,7 +428,7 @@
     "newfstatat_ns": {
       "suite": "vfs_meta",
       "name": "newfstatat_ns",
-      "value": 4005,
+      "value": 4441,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -438,7 +438,7 @@
     "statx_ns": {
       "suite": "vfs_meta",
       "name": "statx_ns",
-      "value": 4025,
+      "value": 4533,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -448,7 +448,7 @@
     "access_ns": {
       "suite": "vfs_meta",
       "name": "access_ns",
-      "value": 4342,
+      "value": 4870,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -458,7 +458,7 @@
     "faccessat2_ns": {
       "suite": "vfs_meta",
       "name": "faccessat2_ns",
-      "value": 4667,
+      "value": 4945,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -468,7 +468,7 @@
     "getcwd_ns": {
       "suite": "vfs_meta",
       "name": "getcwd_ns",
-      "value": 3446,
+      "value": 3700,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -478,7 +478,7 @@
     "statfs_ns": {
       "suite": "vfs_meta",
       "name": "statfs_ns",
-      "value": 3912,
+      "value": 4644,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -488,7 +488,7 @@
     "fstatfs_ns": {
       "suite": "vfs_meta",
       "name": "fstatfs_ns",
-      "value": 2737,
+      "value": 3276,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -498,7 +498,7 @@
     "readlink_ns": {
       "suite": "vfs_meta",
       "name": "readlink_ns",
-      "value": 4694,
+      "value": 5715,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -508,7 +508,7 @@
     "fcntl_getfl_ns": {
       "suite": "vfs_meta",
       "name": "fcntl_getfl_ns",
-      "value": 2198,
+      "value": 2426,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -518,7 +518,7 @@
     "fcntl_getfd_ns": {
       "suite": "vfs_meta",
       "name": "fcntl_getfd_ns",
-      "value": 2167,
+      "value": 2178,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -528,7 +528,7 @@
     "dup_close_ns": {
       "suite": "vfs_meta",
       "name": "dup_close_ns",
-      "value": 4839,
+      "value": 4582,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -539,7 +539,7 @@
     "dup2_close_ns": {
       "suite": "vfs_meta",
       "name": "dup2_close_ns",
-      "value": 4920,
+      "value": 4648,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -550,7 +550,7 @@
     "dup3_close_ns": {
       "suite": "vfs_meta",
       "name": "dup3_close_ns",
-      "value": 5406,
+      "value": 5094,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -561,7 +561,7 @@
     "create_unlink_ns": {
       "suite": "vfs_meta",
       "name": "create_unlink_ns",
-      "value": 17692,
+      "value": 17378,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -573,7 +573,7 @@
     "mkdir_rmdir_ns": {
       "suite": "vfs_meta",
       "name": "mkdir_rmdir_ns",
-      "value": 13421,
+      "value": 12772,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -584,7 +584,7 @@
     "rename_pair_ns": {
       "suite": "vfs_meta",
       "name": "rename_pair_ns",
-      "value": 18440,
+      "value": 17372,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -594,7 +594,7 @@
     "link_unlink_ns": {
       "suite": "vfs_meta",
       "name": "link_unlink_ns",
-      "value": 13846,
+      "value": 12285,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -605,7 +605,7 @@
     "chmod_ns": {
       "suite": "vfs_meta",
       "name": "chmod_ns",
-      "value": 3639,
+      "value": 3274,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -615,7 +615,7 @@
     "utimensat_ns": {
       "suite": "vfs_meta",
       "name": "utimensat_ns",
-      "value": 3740,
+      "value": 3460,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -625,7 +625,7 @@
     "lseek_ns": {
       "suite": "vfs_io",
       "name": "lseek_ns",
-      "value": 2495,
+      "value": 1982,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -635,7 +635,7 @@
     "pread64_4k_ns": {
       "suite": "vfs_io",
       "name": "pread64_4k_ns",
-      "value": 3526,
+      "value": 2694,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -645,7 +645,7 @@
     "pwrite64_4k_ns": {
       "suite": "vfs_io",
       "name": "pwrite64_4k_ns",
-      "value": 7751,
+      "value": 6510,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -655,7 +655,7 @@
     "read_4k_ramfs_ns": {
       "suite": "vfs_io",
       "name": "read_4k_ramfs_ns",
-      "value": 5975,
+      "value": 4667,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -666,7 +666,7 @@
     "write_4k_ramfs_ns": {
       "suite": "vfs_io",
       "name": "write_4k_ramfs_ns",
-      "value": 6091,
+      "value": 4608,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -677,7 +677,7 @@
     "readv_4k_ns": {
       "suite": "vfs_io",
       "name": "readv_4k_ns",
-      "value": 6924,
+      "value": 5493,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -688,7 +688,7 @@
     "writev_4k_ns": {
       "suite": "vfs_io",
       "name": "writev_4k_ns",
-      "value": 8742,
+      "value": 5150,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -699,7 +699,7 @@
     "ftruncate_4k_ns": {
       "suite": "vfs_io",
       "name": "ftruncate_4k_ns",
-      "value": 2665,
+      "value": 2345,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -709,7 +709,7 @@
     "fsync_ramfs_ns": {
       "suite": "vfs_io",
       "name": "fsync_ramfs_ns",
-      "value": 2645,
+      "value": 2132,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -719,7 +719,7 @@
     "memfd_rw_close_ns": {
       "suite": "vfs_io",
       "name": "memfd_rw_close_ns",
-      "value": 14224,
+      "value": 12347,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -732,7 +732,7 @@
     "brk_noop_ns": {
       "suite": "mm",
       "name": "brk_noop_ns",
-      "value": 2195,
+      "value": 2027,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -742,7 +742,7 @@
     "mmap_munmap_4k_ns": {
       "suite": "mm",
       "name": "mmap_munmap_4k_ns",
-      "value": 5174,
+      "value": 4802,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -753,7 +753,7 @@
     "mmap_touch_munmap_ops_sec": {
       "suite": "mm",
       "name": "mmap_touch_munmap_ops_sec",
-      "value": 116419,
+      "value": 126942,
       "unit": "ops/s",
       "direction": "higher",
       "syscalls": [
@@ -764,7 +764,7 @@
     "page_fault_anon_4k_ns": {
       "suite": "mm",
       "name": "page_fault_anon_4k_ns",
-      "value": 1777,
+      "value": 2537,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -775,7 +775,7 @@
     "mprotect_toggle_4k_ns": {
       "suite": "mm",
       "name": "mprotect_toggle_4k_ns",
-      "value": 7875,
+      "value": 7518,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -785,7 +785,7 @@
     "madvise_dontneed_4k_ns": {
       "suite": "mm",
       "name": "madvise_dontneed_4k_ns",
-      "value": 5959,
+      "value": 5645,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -795,7 +795,7 @@
     "mlock_munlock_4k_ns": {
       "suite": "mm",
       "name": "mlock_munlock_4k_ns",
-      "value": 5537,
+      "value": 5023,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -806,7 +806,7 @@
     "mremap_4k_8k_ns": {
       "suite": "mm",
       "name": "mremap_4k_8k_ns",
-      "value": 9895,
+      "value": 9243,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -818,7 +818,7 @@
     "pipe_create_close_ns": {
       "suite": "ipc",
       "name": "pipe_create_close_ns",
-      "value": 12219,
+      "value": 11463,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -829,7 +829,7 @@
     "pipe2_create_close_ns": {
       "suite": "ipc",
       "name": "pipe2_create_close_ns",
-      "value": 12646,
+      "value": 11890,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -840,7 +840,7 @@
     "pipe_1b_rtt_ns": {
       "suite": "ipc",
       "name": "pipe_1b_rtt_ns",
-      "value": 5644,
+      "value": 5222,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -851,7 +851,7 @@
     "epoll_pipe_rtt_ns": {
       "suite": "ipc",
       "name": "epoll_pipe_rtt_ns",
-      "value": 8063,
+      "value": 7572,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -863,7 +863,7 @@
     "epoll_ctl_add_del_ns": {
       "suite": "ipc",
       "name": "epoll_ctl_add_del_ns",
-      "value": 6038,
+      "value": 5807,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -873,7 +873,7 @@
     "poll_pipe_ready_ns": {
       "suite": "ipc",
       "name": "poll_pipe_ready_ns",
-      "value": 3088,
+      "value": 2435,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -883,7 +883,7 @@
     "ppoll_pipe_ready_ns": {
       "suite": "ipc",
       "name": "ppoll_pipe_ready_ns",
-      "value": 3382,
+      "value": 2621,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -893,7 +893,7 @@
     "select_pipe_ready_ns": {
       "suite": "ipc",
       "name": "select_pipe_ready_ns",
-      "value": 3186,
+      "value": 3005,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -903,7 +903,7 @@
     "pselect6_pipe_ready_ns": {
       "suite": "ipc",
       "name": "pselect6_pipe_ready_ns",
-      "value": 3365,
+      "value": 3048,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -913,7 +913,7 @@
     "ctx_switch_pipe_ns": {
       "suite": "ipc",
       "name": "ctx_switch_pipe_ns",
-      "value": 4801,
+      "value": 4776,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -924,7 +924,7 @@
     "pipe_4k_bw_mbps": {
       "suite": "ipc",
       "name": "pipe_4k_bw_mbps",
-      "value": 5595,
+      "value": 6657,
       "unit": "Mbps",
       "direction": "higher",
       "syscalls": [
@@ -935,7 +935,7 @@
     "futex_wake_empty_ns": {
       "suite": "ipc",
       "name": "futex_wake_empty_ns",
-      "value": 2466,
+      "value": 2240,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -945,7 +945,7 @@
     "futex_wait_eagain_ns": {
       "suite": "ipc",
       "name": "futex_wait_eagain_ns",
-      "value": 2565,
+      "value": 2290,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -955,7 +955,7 @@
     "eventfd2_rw_ns": {
       "suite": "ipc",
       "name": "eventfd2_rw_ns",
-      "value": 5539,
+      "value": 5195,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -967,7 +967,7 @@
     "timerfd_set_get_ns": {
       "suite": "ipc",
       "name": "timerfd_set_get_ns",
-      "value": 4886,
+      "value": 4500,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -978,7 +978,7 @@
     "signalfd4_read_ns": {
       "suite": "ipc",
       "name": "signalfd4_read_ns",
-      "value": 6636,
+      "value": 6149,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -990,7 +990,7 @@
     "membarrier_query_ns": {
       "suite": "ipc",
       "name": "membarrier_query_ns",
-      "value": 2138,
+      "value": 1886,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1000,7 +1000,7 @@
     "rt_sigprocmask_noop_ns": {
       "suite": "signal",
       "name": "rt_sigprocmask_noop_ns",
-      "value": 2359,
+      "value": 2152,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1010,7 +1010,7 @@
     "rt_sigaction_query_ns": {
       "suite": "signal",
       "name": "rt_sigaction_query_ns",
-      "value": 2507,
+      "value": 2270,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1020,7 +1020,7 @@
     "rt_sigpending_ns": {
       "suite": "signal",
       "name": "rt_sigpending_ns",
-      "value": 2393,
+      "value": 2225,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1030,7 +1030,7 @@
     "sigaltstack_query_ns": {
       "suite": "signal",
       "name": "sigaltstack_query_ns",
-      "value": 2438,
+      "value": 2172,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1040,7 +1040,7 @@
     "kill_sigusr1_rtt_ns": {
       "suite": "signal",
       "name": "kill_sigusr1_rtt_ns",
-      "value": 7550,
+      "value": 6873,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1051,7 +1051,7 @@
     "socket_close_unix_ns": {
       "suite": "net",
       "name": "socket_close_unix_ns",
-      "value": 8186,
+      "value": 7613,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1062,7 +1062,7 @@
     "socket_close_inet_ns": {
       "suite": "net",
       "name": "socket_close_inet_ns",
-      "value": 8151,
+      "value": 7566,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1073,7 +1073,7 @@
     "socketpair_unix_close_ns": {
       "suite": "net",
       "name": "socketpair_unix_close_ns",
-      "value": 13062,
+      "value": 12355,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1084,7 +1084,7 @@
     "unix_stream_64k_mbps": {
       "suite": "net",
       "name": "unix_stream_64k_mbps",
-      "value": 31943,
+      "value": 35772,
       "unit": "Mbps",
       "direction": "higher",
       "syscalls": [
@@ -1096,7 +1096,7 @@
     "unix_dgram_1k_rtt_ns": {
       "suite": "net",
       "name": "unix_dgram_1k_rtt_ns",
-      "value": 6812,
+      "value": 6449,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1107,7 +1107,7 @@
     "setsockopt_getsockopt_ns": {
       "suite": "net",
       "name": "setsockopt_getsockopt_ns",
-      "value": 5359,
+      "value": 4944,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1118,7 +1118,7 @@
     "getsockname_ns": {
       "suite": "net",
       "name": "getsockname_ns",
-      "value": 2718,
+      "value": 2563,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
@@ -1128,7 +1128,7 @@
     "tcp_loopback_64k_mbps": {
       "suite": "net",
       "name": "tcp_loopback_64k_mbps",
-      "value": 28397,
+      "value": 33338,
       "unit": "Mbps",
       "direction": "higher",
       "syscalls": [
@@ -1144,7 +1144,7 @@
     "udp_loopback_1k_rtt_ns": {
       "suite": "net",
       "name": "udp_loopback_1k_rtt_ns",
-      "value": 8098,
+      "value": 7357,
       "unit": "ns",
       "direction": "lower",
       "syscalls": [
