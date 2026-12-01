@@ -12,21 +12,21 @@ Comprehensive syscall & subsystem microbenchmark suite, Linux x86-64 comparison 
 - [`catalog/syscalls.json`](catalog/syscalls.json) & [`docs/syscall-gap.md`](docs/syscall-gap.md) — Complete 386-entry Linux x86-64 syscall coverage matrix & prioritized missing-syscall roadmap (`P0`/`P1`/`P2`/`P3`).
 - [`reports/latest_comparison.md`](reports/latest_comparison.md) — Full 110-benchmark side-by-side table & Top-15 optimization targets.
 
-## Headline Snapshot (Nilix `cc12437` vs Host Linux `Linux 7.3.6-300.fc45.x86_64`)
+## Headline Snapshot (Nilix `5c4c025` vs Host Linux `Linux 7.3.6-300.fc45.x86_64`)
 
 - **Syscall coverage**: **198 / 386 (51.3%)** Linux x86-64 ABI + **24** Nilix native extensions
-- **Benchmarks measured**: **110** on Nilix HW (`1` beat Host Linux, `6` at `>= 0.80x` parity)
+- **Benchmarks measured**: **110** on Nilix HW (`8` beat Host Linux, `15` at `>= 0.80x` parity)
 
 | Canonical Benchmark | Host Linux | Nilix `kvm_4vcpu` | Nilix `kvm_4vcpu_hw` | HW vs Host |
 |---|---:|---:|---:|---:|
-| `getpid_ns` | 110 ns | 1,827 ns | 605 ns | 0.18x |
-| `ctx_switch_pipe_ns` | 2,857 ns | 4,972 ns | 2,110 ns | **1.35x** |
-| `page_fault_anon_4k_ns` | 1,391 ns | 1,785 ns | 2,040 ns | 0.68x |
-| `mmap_touch_munmap_ops_sec` | 257,433 ops/s | 120,268 ops/s | 176,024 ops/s | 0.68x |
-| `open_read_close_ops_sec` | 672,357 ops/s | 94,908 ops/s | 248,248 ops/s | 0.37x |
-| `epoll_pipe_rtt_ns` | 808 ns | 8,151 ns | 3,293 ns | 0.25x |
-| `unix_stream_64k_mbps` | 44,402 Mbps | 29,805 Mbps | 35,444 Mbps | 0.80x |
-| `tcp_loopback_64k_mbps` | 31,435 Mbps | 23,283 Mbps | 31,272 Mbps | 0.99x |
+| `getpid_ns` | 110 ns | 691 ns | 308 ns | 0.36x |
+| `ctx_switch_pipe_ns` | 2,857 ns | 2,041 ns | 1,334 ns | **2.14x** |
+| `page_fault_anon_4k_ns` | 1,391 ns | 2,399 ns | 1,756 ns | 0.79x |
+| `mmap_touch_munmap_ops_sec` | 257,433 ops/s | 182,733 ops/s | 269,077 ops/s | **1.05x** |
+| `open_read_close_ops_sec` | 672,357 ops/s | 160,370 ops/s | 328,288 ops/s | 0.49x |
+| `epoll_pipe_rtt_ns` | 808 ns | 3,909 ns | 2,236 ns | 0.36x |
+| `unix_stream_64k_mbps` | 44,402 Mbps | 36,618 Mbps | 43,800 Mbps | 0.99x |
+| `tcp_loopback_64k_mbps` | 31,435 Mbps | 34,863 Mbps | 39,765 Mbps | **1.26x** |
 
 See the complete 110-benchmark report in [`reports/latest_comparison.md`](reports/latest_comparison.md) and the full syscall gap tracker in [`docs/syscall-gap.md`](docs/syscall-gap.md).
 
