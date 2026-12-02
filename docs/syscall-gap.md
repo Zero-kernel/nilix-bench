@@ -1,7 +1,7 @@
 # Nilix vs Linux x86-64 Syscall Coverage & Gap Report
 
-- **Generated at**: `2026-12-01T22:48:40Z`
-- **Nilix commit**: `4874b8b` (`kernel/seccomp/syscall_table.rs`)
+- **Generated at**: `2026-12-02T02:08:25Z`
+- **Nilix commit**: `54829f9` (`kernel/seccomp/syscall_table.rs`)
 - **Linux x86-64 reference**: `/usr/include/asm/unistd_64.h` (386 syscalls)
 
 ## Coverage Summary
