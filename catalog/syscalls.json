@@ -1,19 +1,19 @@
 {
   "schema": "nilix-bench.syscalls.v1",
-  "generated_at": "2026-12-02T02:08:25Z",
-  "nilix_commit": "54829f9",
+  "generated_at": "2026-12-04T07:29:26Z",
+  "nilix_commit": "a169043",
   "linux_unistd_source": "/usr/include/asm/unistd_64.h",
   "summary": {
     "linux_x86_64_total": 386,
-    "nilix_linux_implemented": 222,
-    "nilix_linux_coverage_pct": 57.51,
+    "nilix_linux_implemented": 386,
+    "nilix_linux_coverage_pct": 100.0,
     "nilix_native_extensions": 24,
-    "missing_total": 164,
+    "missing_total": 0,
     "missing_by_priority": {
-      "P0": 3,
-      "P1": 56,
-      "P2": 41,
-      "P3": 64
+      "P0": 0,
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
     }
   },
   "linux_syscalls": [
@@ -236,10 +236,10 @@
     {
       "nr": 27,
       "name": "mincore",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Query resident pages in memory range"
+      "nilix_status": "implemented",
+      "nilix_variant": "Mincore",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 28,
@@ -252,26 +252,26 @@
     {
       "nr": 29,
       "name": "shmget",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV shared memory segment create/lookup"
+      "nilix_status": "implemented",
+      "nilix_variant": "Shmget",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 30,
       "name": "shmat",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Attach SysV shared memory"
+      "nilix_status": "implemented",
+      "nilix_variant": "Shmat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 31,
       "name": "shmctl",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Control SysV shared memory"
+      "nilix_status": "implemented",
+      "nilix_variant": "Shmctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 32,
@@ -292,10 +292,10 @@
     {
       "nr": 34,
       "name": "pause",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Sleep until signal delivered"
+      "nilix_status": "implemented",
+      "nilix_variant": "Pause",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 35,
@@ -484,10 +484,10 @@
     {
       "nr": 58,
       "name": "vfork",
-      "nilix_status": "intentional_no_arm",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "vfork: deliberate ENOSYS-by-invariant (sys_clone documents the fallback)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Vfork",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Promises(P_PROC)"
     },
     {
       "nr": 59,
@@ -532,66 +532,66 @@
     {
       "nr": 64,
       "name": "semget",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV semaphore set"
+      "nilix_status": "implemented",
+      "nilix_variant": "Semget",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 65,
       "name": "semop",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV semaphore ops"
+      "nilix_status": "implemented",
+      "nilix_variant": "Semop",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 66,
       "name": "semctl",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV semaphore control"
+      "nilix_status": "implemented",
+      "nilix_variant": "Semctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 67,
       "name": "shmdt",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Detach SysV shared memory"
+      "nilix_status": "implemented",
+      "nilix_variant": "Shmdt",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 68,
       "name": "msgget",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV message queue"
+      "nilix_status": "implemented",
+      "nilix_variant": "Msgget",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 69,
       "name": "msgsnd",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV message send"
+      "nilix_status": "implemented",
+      "nilix_variant": "Msgsnd",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 70,
       "name": "msgrcv",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV message receive"
+      "nilix_status": "implemented",
+      "nilix_variant": "Msgrcv",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 71,
       "name": "msgctl",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "SysV message queue control"
+      "nilix_status": "implemented",
+      "nilix_variant": "Msgctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 72,
@@ -644,10 +644,10 @@
     {
       "nr": 78,
       "name": "getdents",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Getdents",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 79,
@@ -700,10 +700,10 @@
     {
       "nr": 85,
       "name": "creat",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Legacy open(O_CREAT|O_WRONLY|O_TRUNC)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Creat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 86,
@@ -828,10 +828,10 @@
     {
       "nr": 101,
       "name": "ptrace",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Process, Debug & Scheduling",
-      "note": "Debugger & tracer primitive (gdb/strace/rr)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Ptrace",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 102,
@@ -844,10 +844,10 @@
     {
       "nr": 103,
       "name": "syslog",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Kernel log ring buffer read/control (dmesg)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Syslog",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 104,
@@ -1076,10 +1076,10 @@
     {
       "nr": 132,
       "name": "utime",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Legacy timestamp update"
+      "nilix_status": "implemented",
+      "nilix_variant": "Utime",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 133,
@@ -1092,26 +1092,26 @@
     {
       "nr": 134,
       "name": "uselib",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Uselib",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 135,
       "name": "personality",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Personality",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 136,
       "name": "ustat",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Ustat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 137,
@@ -1132,10 +1132,10 @@
     {
       "nr": 139,
       "name": "sysfs",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Sysfs",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 140,
@@ -1244,18 +1244,18 @@
     {
       "nr": 153,
       "name": "vhangup",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Vhangup",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 154,
       "name": "modify_ldt",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "ModifyLdt",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 155,
@@ -1268,10 +1268,10 @@
     {
       "nr": 156,
       "name": "_sysctl",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Sysctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 157,
@@ -1292,10 +1292,10 @@
     {
       "nr": 159,
       "name": "adjtimex",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Adjtimex",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 160,
@@ -1324,186 +1324,186 @@
     {
       "nr": 163,
       "name": "acct",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Acct",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 164,
       "name": "settimeofday",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Legacy wall clock setter"
+      "nilix_status": "implemented",
+      "nilix_variant": "Settimeofday",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 165,
       "name": "mount",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Mount & Container",
-      "note": "Userspace filesystem & bind mounts (tmpfs/procfs/overlay)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Mount",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 166,
       "name": "umount2",
-      "nilix_status": "missing",
-      "priority": "P0",
-      "subsystem": "Mount & Container",
-      "note": "Userspace unmount with MNT_DETACH/MNT_FORCE"
+      "nilix_status": "implemented",
+      "nilix_variant": "Umount2",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 167,
       "name": "swapon",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Swapon",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 168,
       "name": "swapoff",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Swapoff",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 169,
       "name": "reboot",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "System reboot / poweroff / kexec trigger"
+      "nilix_status": "implemented",
+      "nilix_variant": "Reboot",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 170,
       "name": "sethostname",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Set UTS namespace hostname"
+      "nilix_status": "implemented",
+      "nilix_variant": "Sethostname",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 171,
       "name": "setdomainname",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Set UTS NIS domain name"
+      "nilix_status": "implemented",
+      "nilix_variant": "Setdomainname",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 172,
       "name": "iopl",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Iopl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 173,
       "name": "ioperm",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Ioperm",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 174,
       "name": "create_module",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "CreateModule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 175,
       "name": "init_module",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "InitModule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 176,
       "name": "delete_module",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "DeleteModule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 177,
       "name": "get_kernel_syms",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "GetKernelSyms",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 178,
       "name": "query_module",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "QueryModule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 179,
       "name": "quotactl",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Quotactl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 180,
       "name": "nfsservctl",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Nfsservctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 181,
       "name": "getpmsg",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Getpmsg",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 182,
       "name": "putpmsg",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Putpmsg",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 183,
       "name": "afs_syscall",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "AfsSyscall",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 184,
       "name": "tuxcall",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Tuxcall",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 185,
       "name": "security",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Security",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 186,
@@ -1516,106 +1516,106 @@
     {
       "nr": 187,
       "name": "readahead",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Initiate file readahead"
+      "nilix_status": "implemented",
+      "nilix_variant": "Readahead",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 188,
       "name": "setxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Extended attributes (SELinux/capabilities/tar/cp)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Setxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 189,
       "name": "lsetxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Extended attributes (no-follow symlink)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Lsetxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 190,
       "name": "fsetxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Extended attributes by FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fsetxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 191,
       "name": "getxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Read extended attribute"
+      "nilix_status": "implemented",
+      "nilix_variant": "Getxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 192,
       "name": "lgetxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Read extended attribute (no-follow)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Lgetxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 193,
       "name": "fgetxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Read extended attribute by FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fgetxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 194,
       "name": "listxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "List extended attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "Listxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 195,
       "name": "llistxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "List extended attributes (no-follow)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Llistxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 196,
       "name": "flistxattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "List extended attributes by FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Flistxattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 197,
       "name": "removexattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Remove extended attribute"
+      "nilix_status": "implemented",
+      "nilix_variant": "Removexattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 198,
       "name": "lremovexattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Remove extended attribute (no-follow)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Lremovexattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 199,
       "name": "fremovexattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Remove extended attribute by FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fremovexattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 200,
@@ -1628,10 +1628,10 @@
     {
       "nr": 201,
       "name": "time",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Legacy epoch seconds query"
+      "nilix_status": "implemented",
+      "nilix_variant": "Time",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 202,
@@ -1660,66 +1660,66 @@
     {
       "nr": 205,
       "name": "set_thread_area",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "SetThreadArea",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 206,
       "name": "io_setup",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoSetup",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 207,
       "name": "io_destroy",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoDestroy",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 208,
       "name": "io_getevents",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoGetevents",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 209,
       "name": "io_submit",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoSubmit",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 210,
       "name": "io_cancel",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoCancel",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 211,
       "name": "get_thread_area",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "GetThreadArea",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 212,
       "name": "lookup_dcookie",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "LookupDcookie",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 213,
@@ -1732,26 +1732,26 @@
     {
       "nr": 214,
       "name": "epoll_ctl_old",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "EpollCtlOld",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 215,
       "name": "epoll_wait_old",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "EpollWaitOld",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 216,
       "name": "remap_file_pages",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "RemapFilePages",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 217,
@@ -1772,26 +1772,26 @@
     {
       "nr": 219,
       "name": "restart_syscall",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "RestartSyscall",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 220,
       "name": "semtimedop",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Timed SysV semaphore ops"
+      "nilix_status": "implemented",
+      "nilix_variant": "Semtimedop",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 221,
       "name": "fadvise64",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Page cache access-pattern hints"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fadvise64",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 222,
@@ -1836,10 +1836,10 @@
     {
       "nr": 227,
       "name": "clock_settime",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Set system wall clock"
+      "nilix_status": "implemented",
+      "nilix_variant": "ClockSettime",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 228,
@@ -1900,98 +1900,98 @@
     {
       "nr": 235,
       "name": "utimes",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Microsecond timestamp update"
+      "nilix_status": "implemented",
+      "nilix_variant": "Utimes",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 236,
       "name": "vserver",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Vserver",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 237,
       "name": "mbind",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Mbind",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 238,
       "name": "set_mempolicy",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "SetMempolicy",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 239,
       "name": "get_mempolicy",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "GetMempolicy",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 240,
       "name": "mq_open",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue open"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqOpen",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 241,
       "name": "mq_unlink",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue unlink"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqUnlink",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 242,
       "name": "mq_timedsend",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue timed send"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqTimedsend",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 243,
       "name": "mq_timedreceive",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue timed receive"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqTimedreceive",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 244,
       "name": "mq_notify",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue notification"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqNotify",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 245,
       "name": "mq_getsetattr",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "POSIX message queue attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "MqGetsetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 246,
       "name": "kexec_load",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "KexecLoad",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 247,
@@ -2004,74 +2004,74 @@
     {
       "nr": 248,
       "name": "add_key",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "AddKey",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 249,
       "name": "request_key",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "RequestKey",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 250,
       "name": "keyctl",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Keyctl",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 251,
       "name": "ioprio_set",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoprioSet",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 252,
       "name": "ioprio_get",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoprioGet",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 253,
       "name": "inotify_init",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Legacy inotify instance creation"
+      "nilix_status": "implemented",
+      "nilix_variant": "InotifyInit",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 254,
       "name": "inotify_add_watch",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Register watched path & event mask"
+      "nilix_status": "implemented",
+      "nilix_variant": "InotifyAddWatch",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 255,
       "name": "inotify_rm_watch",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Remove inotify watch"
+      "nilix_status": "implemented",
+      "nilix_variant": "InotifyRmWatch",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 256,
       "name": "migrate_pages",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "MigratePages",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 257,
@@ -2108,10 +2108,10 @@
     {
       "nr": 261,
       "name": "futimesat",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "System & Clock Compat",
-      "note": "Legacy dirfd timestamp update"
+      "nilix_status": "implemented",
+      "nilix_variant": "Futimesat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 262,
@@ -2252,10 +2252,10 @@
     {
       "nr": 279,
       "name": "move_pages",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "MovePages",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 280,
@@ -2372,10 +2372,10 @@
     {
       "nr": 294,
       "name": "inotify_init1",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "File/directory change notification (hot-reload/systemd)"
+      "nilix_status": "implemented",
+      "nilix_variant": "InotifyInit1",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 295,
@@ -2404,10 +2404,10 @@
     {
       "nr": 298,
       "name": "perf_event_open",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Hardware/software PMU counters"
+      "nilix_status": "implemented",
+      "nilix_variant": "PerfEventOpen",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 299,
@@ -2420,18 +2420,18 @@
     {
       "nr": 300,
       "name": "fanotify_init",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Filesystem-wide access/security notification"
+      "nilix_status": "implemented",
+      "nilix_variant": "FanotifyInit",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 301,
       "name": "fanotify_mark",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Attach fanotify mark"
+      "nilix_status": "implemented",
+      "nilix_variant": "FanotifyMark",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 302,
@@ -2444,34 +2444,34 @@
     {
       "nr": 303,
       "name": "name_to_handle_at",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "NameToHandleAt",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 304,
       "name": "open_by_handle_at",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "OpenByHandleAt",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 305,
       "name": "clock_adjtime",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "ClockAdjtime",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 306,
       "name": "syncfs",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Filesystem Watch & xattr",
-      "note": "Sync single filesystem containing FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Syncfs",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 307,
@@ -2500,34 +2500,34 @@
     {
       "nr": 310,
       "name": "process_vm_readv",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Cross-process memory read"
+      "nilix_status": "implemented",
+      "nilix_variant": "ProcessVmReadv",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 311,
       "name": "process_vm_writev",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "Cross-process memory write"
+      "nilix_status": "implemented",
+      "nilix_variant": "ProcessVmWritev",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 312,
       "name": "kcmp",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Kcmp",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 313,
       "name": "finit_module",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "FinitModule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 314,
@@ -2580,18 +2580,18 @@
     {
       "nr": 320,
       "name": "kexec_file_load",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "KexecFileLoad",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 321,
       "name": "bpf",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "eBPF programs & maps"
+      "nilix_status": "implemented",
+      "nilix_variant": "Bpf",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 322,
@@ -2604,10 +2604,10 @@
     {
       "nr": 323,
       "name": "userfaultfd",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Userspace page-fault handling (live migration/GC)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Userfaultfd",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 324,
@@ -2620,10 +2620,10 @@
     {
       "nr": 325,
       "name": "mlock2",
-      "nilix_status": "missing",
-      "priority": "P1",
-      "subsystem": "Memory & IPC Compat",
-      "note": "mlock with MLOCK_ONFAULT"
+      "nilix_status": "implemented",
+      "nilix_variant": "Mlock2",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 326,
@@ -2652,26 +2652,26 @@
     {
       "nr": 329,
       "name": "pkey_mprotect",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "PkeyMprotect",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 330,
       "name": "pkey_alloc",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "PkeyAlloc",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 331,
       "name": "pkey_free",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "PkeyFree",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 332,
@@ -2684,10 +2684,10 @@
     {
       "nr": 333,
       "name": "io_pgetevents",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoPgetevents",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 334,
@@ -2700,18 +2700,18 @@
     {
       "nr": 335,
       "name": "uretprobe",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Uretprobe",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 336,
       "name": "uprobe",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Uprobe",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 424,
@@ -2724,74 +2724,74 @@
     {
       "nr": 425,
       "name": "io_uring_setup",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "io_uring submission/completion ring setup"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoUringSetup",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 426,
       "name": "io_uring_enter",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "io_uring submit & wait"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoUringEnter",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 427,
       "name": "io_uring_register",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "io_uring fixed buffers/files registration"
+      "nilix_status": "implemented",
+      "nilix_variant": "IoUringRegister",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 428,
       "name": "open_tree",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: clone/open mount tree"
+      "nilix_status": "implemented",
+      "nilix_variant": "OpenTree",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 429,
       "name": "move_mount",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: attach mount"
+      "nilix_status": "implemented",
+      "nilix_variant": "MoveMount",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 430,
       "name": "fsopen",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: open fs context"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fsopen",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 431,
       "name": "fsconfig",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: configure fs context"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fsconfig",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 432,
       "name": "fsmount",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: create mount fd"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fsmount",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 433,
       "name": "fspick",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "New mount API: reconfigure existing mount"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fspick",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 434,
@@ -2844,10 +2844,10 @@
     {
       "nr": 440,
       "name": "process_madvise",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Remote process memory advice"
+      "nilix_status": "implemented",
+      "nilix_variant": "ProcessMadvise",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 441,
@@ -2860,82 +2860,82 @@
     {
       "nr": 442,
       "name": "mount_setattr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "ID-mapped / recursive mount attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "MountSetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 443,
       "name": "quotactl_fd",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "QuotactlFd",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 444,
       "name": "landlock_create_ruleset",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Unprivileged Landlock sandboxing"
+      "nilix_status": "implemented",
+      "nilix_variant": "LandlockCreateRuleset",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 445,
       "name": "landlock_add_rule",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Add Landlock rule"
+      "nilix_status": "implemented",
+      "nilix_variant": "LandlockAddRule",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 446,
       "name": "landlock_restrict_self",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Enforce Landlock ruleset"
+      "nilix_status": "implemented",
+      "nilix_variant": "LandlockRestrictSelf",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 447,
       "name": "memfd_secret",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Direct-map-unmapped secret memory"
+      "nilix_status": "implemented",
+      "nilix_variant": "MemfdSecret",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 448,
       "name": "process_mrelease",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Reap dying process memory via pidfd"
+      "nilix_status": "implemented",
+      "nilix_variant": "ProcessMrelease",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 449,
       "name": "futex_waitv",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Wait on multiple futexes simultaneously"
+      "nilix_status": "implemented",
+      "nilix_variant": "FutexWaitv",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 450,
       "name": "set_mempolicy_home_node",
-      "nilix_status": "missing",
-      "priority": "P3",
-      "subsystem": "Legacy / NUMA / Kernel Modules / Niche",
-      "note": "Rarely required by modern Linux userspace"
+      "nilix_status": "implemented",
+      "nilix_variant": "SetMempolicyHomeNode",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 451,
       "name": "cachestat",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Query page cache residency stats"
+      "nilix_status": "implemented",
+      "nilix_variant": "Cachestat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 452,
@@ -2948,162 +2948,162 @@
     {
       "nr": 453,
       "name": "map_shadow_stack",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Intel CET shadow stack mapping"
+      "nilix_status": "implemented",
+      "nilix_variant": "MapShadowStack",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 454,
       "name": "futex_wake",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Modern futex2 wake"
+      "nilix_status": "implemented",
+      "nilix_variant": "FutexWake",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 455,
       "name": "futex_wait",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Modern futex2 wait"
+      "nilix_status": "implemented",
+      "nilix_variant": "FutexWait",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 456,
       "name": "futex_requeue",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Modern futex2 requeue"
+      "nilix_status": "implemented",
+      "nilix_variant": "FutexRequeue",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 457,
       "name": "statmount",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Structured mount metadata query"
+      "nilix_status": "implemented",
+      "nilix_variant": "Statmount",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 458,
       "name": "listmount",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Enumerate mounts in namespace"
+      "nilix_status": "implemented",
+      "nilix_variant": "Listmount",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 459,
       "name": "lsm_get_self_attr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Structured LSM self attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "LsmGetSelfAttr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 460,
       "name": "lsm_set_self_attr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Modify LSM self attributes"
+      "nilix_status": "implemented",
+      "nilix_variant": "LsmSetSelfAttr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 461,
       "name": "lsm_list_modules",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "List active LSM modules"
+      "nilix_status": "implemented",
+      "nilix_variant": "LsmListModules",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 462,
       "name": "mseal",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Memory mapping sealing (Chrome/glibc)"
+      "nilix_status": "implemented",
+      "nilix_variant": "Mseal",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 463,
       "name": "setxattrat",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.13 dirfd xattr set"
+      "nilix_status": "implemented",
+      "nilix_variant": "Setxattrat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 464,
       "name": "getxattrat",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.13 dirfd xattr get"
+      "nilix_status": "implemented",
+      "nilix_variant": "Getxattrat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 465,
       "name": "listxattrat",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.13 dirfd xattr list"
+      "nilix_status": "implemented",
+      "nilix_variant": "Listxattrat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 466,
       "name": "removexattrat",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.13 dirfd xattr remove"
+      "nilix_status": "implemented",
+      "nilix_variant": "Removexattrat",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 467,
       "name": "open_tree_attr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.15 open_tree + mount_setattr"
+      "nilix_status": "implemented",
+      "nilix_variant": "OpenTreeAttr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 468,
       "name": "file_getattr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.17 extended fsxattr get"
+      "nilix_status": "implemented",
+      "nilix_variant": "FileGetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 469,
       "name": "file_setattr",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.17 extended fsxattr set"
+      "nilix_status": "implemented",
+      "nilix_variant": "FileSetattr",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 470,
       "name": "listns",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.18 namespace enumeration"
+      "nilix_status": "implemented",
+      "nilix_variant": "Listns",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 471,
       "name": "rseq_slice_yield",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Linux 6.19 rseq time-slice extension yield"
+      "nilix_status": "implemented",
+      "nilix_variant": "RseqSliceYield",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     },
     {
       "nr": 472,
       "name": "fchroot",
-      "nilix_status": "missing",
-      "priority": "P2",
-      "subsystem": "Modern Linux 5.x/6.x Async & Security",
-      "note": "Change root via directory FD"
+      "nilix_status": "implemented",
+      "nilix_variant": "Fchroot",
+      "strict_allowed": false,
+      "pledge": "PledgePolicy::Unpledged"
     }
   ],
   "nilix_native_syscalls": [
