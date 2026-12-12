@@ -1,7 +1,7 @@
 {
   "schema": "nilix-bench.syscalls.v1",
-  "generated_at": "2026-12-04T07:29:26Z",
-  "nilix_commit": "a169043",
+  "generated_at": "2026-12-12T17:27:11Z",
+  "nilix_commit": "22914146",
   "linux_unistd_source": "/usr/include/asm/unistd_64.h",
   "summary": {
     "linux_x86_64_total": 386,

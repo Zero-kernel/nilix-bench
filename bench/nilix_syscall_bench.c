@@ -3669,6 +3669,13 @@ int main(int argc, char **argv) {
         { "full_compat_abi", 2, run_suite_full_compat_abi },
     };
 
+    /* Let guest vDSO/TSC timekeeping settle past initial calibration before
+     * timing the first microbenchmark (avoids 0-ns / 1-ns quantization). */
+    {
+        struct timespec settle = { .tv_sec = 0, .tv_nsec = 25000000 };
+        (void)nanosleep(&settle, NULL);
+    }
+
     int ran_suites = 0;
     for (size_t i = 0; i < sizeof(suites) / sizeof(suites[0]); i++) {
         if (only_suite) {
